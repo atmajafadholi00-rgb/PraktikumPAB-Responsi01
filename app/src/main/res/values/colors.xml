@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Vaultly Premium Palette -->
+    <color name="midnight_blue">#050C1A</color>
+    <color name="electric_cyan">#00FBFF</color>
+    <color name="silver_blue">#A5ADBA</color>
+
+    <!-- Logo Specific Colors -->
+    <color name="titanium_light">#1A2E5A</color>
+    <color name="titanium_deep">#0D1B3E</color>
+    <color name="metallic_rim">#3A5A9A</color>
+    <color name="crevice_deep">#02050D</color>
+
+    <!-- Theme Branding Aliases -->
+    <color name="primary">@color/midnight_blue</color>
+    <color name="primary_dark">@color/crevice_deep</color>
+    <color name="accent">@color/electric_cyan</color>
+
+    <!-- UI Standards -->
+    <color name="background">@color/midnight_blue</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="color_error">#D32F2F</color>
+
+    <!-- Launcher -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

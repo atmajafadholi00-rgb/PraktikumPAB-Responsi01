@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Vaultly</string>
+    <string name="brand_name">VAULTLY</string>
+    <string name="system_tagline">INTELLIGENT ADAPTIVE SYSTEM</string>
+    <string name="exit_title">Konfirmasi Keluar</string>
+    <string name="exit_message">Apakah Anda yakin ingin keluar dari aplikasi?</string>
+    <string name="cancel">Batal</string>
+    <string name="exit">Keluar</string>
+    <string name="exit_icon">Ikon Keluar</string>
+</resources>
